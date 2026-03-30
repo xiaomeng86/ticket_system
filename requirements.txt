@@ -1,0 +1,30 @@
+# FastAPI工单系统依赖
+# 核心框架
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+
+# 数据库
+sqlalchemy==2.0.25
+aiomysql==0.2.0
+alembic==1.13.1
+
+# Redis
+redis==5.0.1
+
+# 认证和安全
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+pydantic[email]==2.5.3
+pydantic-settings==2.1.0
+
+# 配置和环境
+python-dotenv==1.0.0
+
+# 测试
+pytest==7.4.4
+pytest-asyncio==0.23.3
+httpx==0.26.0
+
+# 其他
+email-validator==2.1.0
